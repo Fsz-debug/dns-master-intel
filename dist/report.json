@@ -5,17 +5,17 @@
   ],
   "source_stats": {
     "hagezi-pro": {
-      "parsed_domains": 242395,
-      "new_unique_domains": 242395
+      "parsed_domains": 242633,
+      "new_unique_domains": 242633
     },
     "hagezi-tif-mini": {
-      "parsed_domains": 130398,
-      "new_unique_domains": 94343
+      "parsed_domains": 131232,
+      "new_unique_domains": 95233
     }
   },
   "custom_block": 0,
   "custom_allow": 0,
   "removed_by_allow": 0,
-  "final_domains": 336738,
+  "final_domains": 337866,
   "errors": []
 }
